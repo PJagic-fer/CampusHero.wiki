@@ -2,6 +2,6 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Campus Hero
-Tim: <TG07.4>
-Campus Hero
-Nastavnik: Vlado Sruk
+### Tim: <TG07.4>
+### Campus Hero
+### Nastavnik: Vlado Sruk
