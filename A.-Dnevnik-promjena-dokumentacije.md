@@ -4,3 +4,4 @@
 | 0.2 | Napisan opis projektnog zadatka | Vida Trlek | 9. 11. 2024. |
 | 0.3 | Napisana Analiza zahtjeva | Vida Trlek | 9. 11. 2024. |
 | 0.4 | Raspisani UC zahtjevi | Patrik Marekovic | 12. 11. 2024. |
+| 0.5 | Raspisani UC zahtjevi (UC5-UC13 | Luka Špiljak | 12. 11. 2024 |
