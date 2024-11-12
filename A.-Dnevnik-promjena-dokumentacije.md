@@ -3,3 +3,4 @@
 | 0.1 | Napravljen predložak | Vida Trlek | 4. 11. 2024. |
 | 0.2 | Napisan opis projektnog zadatka | Vida Trlek | 9. 11. 2024. |
 | 0.3 | Napisana Analiza zahtjeva | Vida Trlek | 9. 11. 2024. |
+| 0.4 | Raspisani UC zahtjevi | Vida Trlek | 12. 11. 2024. |
