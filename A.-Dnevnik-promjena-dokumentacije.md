@@ -6,4 +6,5 @@
 | 0.4 | Raspisani UC zahtjevi | Patrik Marekovic | 12. 11. 2024. |
 | 0.5 | Raspisani UC zahtjevi (UC5-UC13) | Luka Špiljak | 12. 11. 2024 |
 | 0.6 | Standardiziran format UC zapisa, dodano ime tima gdje je falilo | Patrik Marekovic | 12. 11. 2024 |
-| 0.7 | Napisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 13. 11. 2024. |
+| 0.7 | Unutar točke 4 dodani dijagrami za stavke 4. i 5. | Petra Jagić | 12. 11. 2024 |
+| 0.8 | Napisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 13. 11. 2024. |
