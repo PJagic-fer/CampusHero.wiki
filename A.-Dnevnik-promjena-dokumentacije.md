@@ -10,3 +10,4 @@
 | 0.8 | Napisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 13. 11. 2024. |
 | 0.9 | Završen prikaz aktivnosti grupe | Petra Jagić | 13. 11. 2024. |
 | 0.10 | Dodani linkovi u popisu literature | Petra Jagić | 13. 11. 2024. |
+| 0.11 | Napisan opis aktora i dionika u analizi zahtjeva | Vida Trlek | 14. 11. 2024. |
