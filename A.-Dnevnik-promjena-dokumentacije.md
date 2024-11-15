@@ -13,3 +13,4 @@
 | 0.11 | Napisan opis aktora i dionika u analizi zahtjeva | Vida Trlek | 14. 11. 2024. |
 | 0.12 | Prepravljeni opisi obrazaca uporabe | Vida Trlek | 15. 11. 2024. |
 | 0.13 | Popravljena analiza uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 15. 11. 2024. |
+| 0.14 | Dodane prepravljene slike UC dijagrama i sekvencijskih dijagrama te opisi sekvencijskih dijagrama | Vida Trlek | 15. 11. 2024. |
