@@ -3,5 +3,5 @@
 ## Fakultet elektrotehnike i računarstva
 # Campus Hero
 ### Tim: <TG07.4>
-### Campus Hero
+### Heroji
 ### Nastavnik: Vlado Sruk

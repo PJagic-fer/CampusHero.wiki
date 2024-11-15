@@ -3,3 +3,13 @@
 | 0.1 | Napravljen predložak | Vida Trlek | 4. 11. 2024. |
 | 0.2 | Napisan opis projektnog zadatka | Vida Trlek | 9. 11. 2024. |
 | 0.3 | Napisana Analiza zahtjeva | Vida Trlek | 9. 11. 2024. |
+| 0.4 | Raspisani UC zahtjevi | Patrik Marekovic | 12. 11. 2024. |
+| 0.5 | Raspisani UC zahtjevi (UC5-UC13) | Luka Špiljak | 12. 11. 2024 |
+| 0.6 | Standardiziran format UC zapisa, dodano ime tima gdje je falilo | Patrik Marekovic | 12. 11. 2024 |
+| 0.7 | Unutar točke 4 dodani dijagrami za stavke 4. i 5. | Petra Jagić | 12. 11. 2024 |
+| 0.8 | Napisana tablica uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 13. 11. 2024. |
+| 0.9 | Završen prikaz aktivnosti grupe | Petra Jagić | 13. 11. 2024. |
+| 0.10 | Dodani linkovi u popisu literature | Petra Jagić | 13. 11. 2024. |
+| 0.11 | Napisan opis aktora i dionika u analizi zahtjeva | Vida Trlek | 14. 11. 2024. |
+| 0.12 | Prepravljeni opisi obrazaca uporabe | Vida Trlek | 15. 11. 2024. |
+| 0.13 | Popravljena analiza uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 15. 11. 2024. |
