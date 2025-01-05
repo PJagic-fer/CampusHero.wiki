@@ -15,3 +15,4 @@
 | 0.13 | Popravljena analiza uključenosti ključnih funkcionalnosti u obrasce uporabe | Vida Trlek | 15. 11. 2024. |
 | 0.14 | Dodane prepravljene slike UC dijagrama i sekvencijskih dijagrama te opisi sekvencijskih dijagrama | Vida Trlek | 15. 11. 2024. |
 | 0.15 | Popravljen raspored i naslovi poglavlja | Vida Trlek | 5. 1. 2024. |
+| 0.16 | Popravljeni nefunkcionalni zahtjevi | Vida Trlek | 5. 1. 2024. |
