@@ -18,3 +18,4 @@
 | 0.16 | Popravljeni nefunkcionalni zahtjevi | Vida Trlek | 5. 1. 2025. |
 | 0.17 | Dodani dijagrami stanja, dijagram aktivnosti i dijagram komponenata | Vida Trlek | 7. 1. 2025. |
 | 0.18 | Dodani dijagram aktivnosti i dijagram razmještaja | Vida Trlek | 19. 1. 2025. |
+| 0.19 | Dodana dokumentacija za ispitne slučajeve | Vida Trlek | 20. 1. 2025. |
