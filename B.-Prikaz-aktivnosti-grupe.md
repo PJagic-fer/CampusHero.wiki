@@ -266,12 +266,37 @@ _31. sastanak_
 # Tablica aktivnosti drugi ciklus
 | aktivnost | Josip Galić | Ana Heski | Petra Jagić | Patrik Mereković | Luka Špiljak | Luka Štruk | Vida Trlek |
 | :-------: | :----------:| :-------: | :---------: | :--------------: | :----------: | :--------: | :-------:  |
-|frontend forumi||||||||
-|frontend recenzije||||||||
-|backend forumi||||||||
-|||||||||
-|||||||||
-
+|Frontend forumi| 8h | - | - | - | - | - | - |
+|Frontend recenzije| 8h | - | - | - | - | - | - |
+|Backend forumi| - | 6h | 8h | - | - | - | - |
+|Backend recenzije| - | - | 6h | - | - | - | - |
+|Live menze frontend| 8h | - | - | - | - | - | - |
+|Buddy sistem frontend| 5h | - | - | - | - | - | - |
+|Responzivnost| 3h | - | - | - | - | - | - |
+|Frontend buddy sistem | - | 2h | - | - | - | 10h | - |
+|Backend buddy sistem| - | - | - | 15h | - | - | - |
+|Frontend home page| - | - | - | - | 3h | 7h | - |
+|Spajanje frontend-a| - | - | - | - | - | 5h | - |
+|Frontend debug| - | - | - | - | - | 5h | - |
+|Backend admin| - | 6h | 3h | - | - | - | - |
+|Frontend admin| - | 7h | - | - | - | - | - |
+|Dizajn foruma| - | 2h | - | - | - | - | - |
+|Backend live menze| - | 7h | - | - | - | - | - |
+|Backend debug| - | 4h | 5h | 5h | - | - | - |
+|Dijagrami stanja| - | - | - | - | - | - | 4h |
+|Dijagrami aktivnosti| - | - | - | - | - | - | 3h |
+|Dijagram komponenata| - | - | - | - | - | - | 3h |
+|Dijagram razmještaja| - | - | - | - | - | - | 3h |
+|Dokumentacija ispitnih slučaja| - | - | - | - | - | - | 1h |
+|Dokumentacija tehnologije| - | - | - | - | - | - | 1h |
+|Upute za puštanje u pogon| - | - | - | - | - | - | 2h |
+|Dokumentacija zaključka| - | - | - | - | - | - | 2h |
+|Testiranje| - | - | - | - | 20h | - | - |
+|Rad na bazi podataka| - | - | 3h | 3h | - | - | - |
+|Deploy| - | 3h | 4h | - | - | - | - |
+|Izrada prezentacije| - | - |3h| - | - | - | - |
+|Dokumentacija aktivnosti grupe| - | - | 4h | - | - | - | - |
+|Dokumentacija arhitekture| - | 2h | 2h | - | - | - | - |
 
 
 # Dijagram pregleda promjena
