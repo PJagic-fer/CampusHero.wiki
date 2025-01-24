@@ -21,4 +21,5 @@
 | 0.19 | Dodana dokumentacija za ispitne slučajeve | Vida Trlek | 20. 1. 2025. |
 | 0.20 | Dodane korištene tehnologije i alati te njihov opis | Vida Trlek | 23. 1. 2025. |
 | 0.21 | Ispunjene upute za puštanje u pogon | Vida Trlek | 23. 1. 2025. |
-| 0.21 | Napisan zaključak | Vida Trlek | 23. 1. 2025. |
+| 0.22 | Napisan zaključak | Vida Trlek | 23. 1. 2025. |
+| 0.23 | Dodani popravljeni dijagrami (dijagram razmještaja, dijagram komponenata, dijagram stanja) | Vida Trlek | 24. 1. 2025. |
