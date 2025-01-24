@@ -300,9 +300,9 @@ _31. sastanak_
 
 
 # Dijagram pregleda promjena
-![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/Contributors1.png)
-![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/Contributors2.png)
-![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/Contributors3.png)
+![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/NoviCont1.png)
+![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/NoviCont2.png)
+![](https://github.com/PJagic-fer/CampusHero/blob/master/wiki_images/NoviCodeFreq.png)
 # Ključni izazovi i rješenja
 * Izazovi:
   > * Prvi susret s SpringBoot-om
