@@ -23,3 +23,4 @@
 | 0.21 | Ispunjene upute za puštanje u pogon | Vida Trlek | 23. 1. 2025. |
 | 0.22 | Napisan zaključak | Vida Trlek | 23. 1. 2025. |
 | 0.23 | Dodani popravljeni dijagrami (dijagram razmještaja, dijagram komponenata, dijagram stanja) | Vida Trlek | 24. 1. 2025. |
+| 0.24 | Dodani dijagrami aktivnosti grupe, dijagrami razreda, UML dijagrami te dijagrami baze podataka | Petra Jagić | 24. 1. 2025. |
