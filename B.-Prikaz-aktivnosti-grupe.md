@@ -274,7 +274,7 @@ _31. sastanak_
 |Buddy sistem frontend| 5h | - | - | - | - | - | - |
 |Responzivnost| 3h | - | - | - | - | - | - |
 |Frontend buddy sistem | - | 2h | - | - | - | 10h | - |
-|Backend buddy sistem| - | - | - | 15h | - | - | - |
+|Backend buddy sistem| - | - | - | 20h | - | - | - |
 |Frontend home page| - | - | - | - | 3h | 7h | - |
 |Spajanje frontend-a| - | - | - | - | - | 5h | - |
 |Frontend debug| - | - | - | - | - | 5h | - |
@@ -282,7 +282,7 @@ _31. sastanak_
 |Frontend admin| - | 7h | - | - | - | - | - |
 |Dizajn foruma| - | 2h | - | - | - | - | - |
 |Backend live menze| - | 7h | - | - | - | - | - |
-|Backend debug| - | 4h | 5h | 5h | - | - | - |
+|Backend debug| - | 4h | 5h | 10h | - | - | - |
 |Dijagrami stanja| - | - | - | - | - | - | 4h |
 |Dijagrami aktivnosti| - | - | - | - | - | - | 3h |
 |Dijagram komponenata| - | - | - | - | - | - | 3h |
