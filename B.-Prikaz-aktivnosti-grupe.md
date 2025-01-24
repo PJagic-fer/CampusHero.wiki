@@ -119,7 +119,112 @@ _16. sastanak_
 * Teme sastanka:
   > * poteškoće oko deploya
   > * dovršavanje dokumentacije
+***
 
+_17. sastanak_
+* Datum 9. prosinca 2024.
+* Prisustvovali: Josip Galić, Ana Heski, Petra Jagić, Luka Štruk
+* Teme sastanka:
+  > * organizacija frontenda
+***
+
+_18. sastanak_
+* Datum 11. prosinca 2024.
+* Prisustvovali: Josip Galić, Ana Heski, Petra Jagić, Patrik Mereković, Luka Špiljak, Luka Štruk, Vida Trlek
+* Teme sastanka:
+  > * napredak i rad na projektu
+***
+
+_19. sastanak_
+* Datum 17. prosinca 2024. 
+* Prisustvovali: konzultacije s asistentom 
+* Teme sastanka:
+  > * bodovanje projekta
+***
+
+_20. sastanak_
+* Datum 22. prosinca 2024.
+* Prisustvovali: Josip Galić, Ana Heski, Petra Jagić, Patrik Mereković, Luka Špiljak, Luka Štruk, Vida Trlek
+* Teme sastanka:
+  > * napredak i rad na projektu
+***
+
+_21. sastanak_
+* Datum 30. prosinca 2024.
+* Prisustvovali: Josip Galić, Ana Heski, Petra Jagić, Patrik Mereković, Luka Špiljak, Luka Štruk, Vida Trlek
+* Teme sastanka:
+  > * napredak i rad na projektu
+***
+
+_22. sastanak_
+* Datum 2. siječnja 2025.
+* Prisustvovali: Ana Heski, Petra Jagić
+* Teme sastanka:
+  > * rad na objavama
+***
+
+_23. sastanak_
+* Datum 3. siječnja 2025.
+* Prisustvovali: Ana Heski, Petra Jagić
+* Teme sastanka:
+  > * rad na objavama
+***
+
+_24. sastanak_
+* Datum 5. siječnja 2025.
+* Prisustvovali: Josip Galić, Ana Heski, Petra Jagić, Patrik Mereković, Luka Špiljak, Luka Štruk, Vida Trlek
+* Teme sastanka:
+  > * napredak i rad na projektu
+***
+
+_25. sastanak_
+* Datum 7. siječnja 2025.
+* Prisustvovali: konzultacije s asistentom 
+* Teme sastanka:
+  > * napredak projekta
+***
+
+_26. sastanak_
+* Datum 8. siječnja 2025.
+* Prisustvovali: Ana Heski, Patrik Mereković, Luka Štruk
+* Teme sastanka:
+  > * dogovor oko funkcionalnosti buddy svijeta, home stranice i pretežito varijacija u izgledu frontenda
+***
+
+_27. sastanak_
+* Datum 9. siječnja 2025.
+* Prisustvovali: Ana Heski, Luka Štruk
+* Teme sastanka:
+  > * određivanje funkcionalnosti isključivo za registrirane i neregistrirane korisnike
+***
+
+_28. sastanak_
+* Datum 14. siječnja 2025.
+* Prisustvovali: konzultacije s asistentom
+* Teme sastanka:
+  > * napredak projekta
+***
+
+_29. sastanak_
+* Datum 20. siječnja 2025.
+* Prisustvovali: Josip Galić, Ana Heski,Luka Štruk
+* Teme sastanka:
+  > * uspostavljanje detaljnog izgled frontenda, dorada home stranice, rad na guide-ovima
+***
+
+_30. sastanak_
+* Datum 20. siječnja 2025.
+* Prisustvovali: Luka Špiljak, Vida Trlek
+* Teme sastanka:
+  > * Ispitivanje programskog rješenja i dokumentacija testiranja
+***
+
+_31. sastanak_
+* Datum 21. siječnja 2025.
+* Prisustvovali: Josip Galić, Ana Heski, Patrik Mereković, Luka Štruk
+* Teme sastanka:
+  > * spajanje frontenda i backenda, provjera, dorada frontenda
+***
 
 
 
@@ -130,7 +235,7 @@ _16. sastanak_
 
 ![Gantt chart plana rada](https://github.com/PJagic-fer/CampusHero/blob/devdoc/wiki_images/Plan_rada.png)
 
-# Tablica aktivnosti 
+# Tablica aktivnosti prvi ciklus
 | aktivnost | Josip Galić | Ana Heski | Petra Jagić | Patrik Mereković | Luka Špiljak | Luka Štruk | Vida Trlek |
 | :-------: | :----------:| :-------: | :---------: | :--------------: | :----------: | :--------: | :-------:  |
 | Upravljanje projektom | - | - | 6h | 1h | - | - | - |
@@ -157,6 +262,15 @@ _16. sastanak_
 | Privremena in-memory baza podataka| - | 2h | - | - | - | - | - |
 | PostreSQL baza podataka | - | - | 3h | - | - | - | - |
 | Spajanje frontend-a | 4h | 5h | 2h | 2h | - | 2h | - |
+
+# Tablica aktivnosti drugi ciklus
+| aktivnost | Josip Galić | Ana Heski | Petra Jagić | Patrik Mereković | Luka Špiljak | Luka Štruk | Vida Trlek |
+| :-------: | :----------:| :-------: | :---------: | :--------------: | :----------: | :--------: | :-------:  |
+|frontend forumi||||||||
+|frontend recenzije||||||||
+|backend forumi||||||||
+|||||||||
+|||||||||
 
 
 
